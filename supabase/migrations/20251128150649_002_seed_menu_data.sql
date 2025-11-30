@@ -34,7 +34,7 @@ SELECT
   'Bruschetta',
   'Toasted bread with tomatoes, garlic, and basil',
   8.99,
-  'https://images.pexels.com/photos/3915857/pexels-photo-3915857.jpeg?auto=compress&cs=tinysrgb&w=600',
+  '/images/Bruschetta.jpg',
   true,
   true,
   0
@@ -47,7 +47,7 @@ SELECT
   'Mozzarella Sticks',
   'Crispy fried mozzarella served with marinara sauce',
   7.99,
-  'https://images.pexels.com/photos/821365/pexels-photo-821365.jpeg?auto=compress&cs=tinysrgb&w=600',
+  '/images/Mozzarella Sticks.jpg',
   true,
   true,
   0
@@ -60,7 +60,7 @@ SELECT
   'Calamari Rings',
   'Tender squid rings lightly fried and seasoned',
   9.99,
-  'https://images.pexels.com/photos/1092730/pexels-photo-1092730.jpeg?auto=compress&cs=tinysrgb&w=600',
+  '/images/Calamari Rings.jpg',
   true,
   false,
   1
@@ -73,7 +73,7 @@ SELECT
   'Spring Rolls',
   'Fresh vegetables wrapped in crispy rice paper',
   6.99,
-  'https://images.pexels.com/photos/3026808/pexels-photo-3026808.jpeg?auto=compress&cs=tinysrgb&w=600',
+  '/images/Spring Rolls.jpg',
   true,
   true,
   1
@@ -86,7 +86,7 @@ SELECT
   'Grilled Salmon',
   'Atlantic salmon fillet with lemon butter sauce and seasonal vegetables',
   24.99,
-  'https://images.pexels.com/photos/1092730/pexels-photo-1092730.jpeg?auto=compress&cs=tinysrgb&w=600',
+  '/images/Grilled Salmon.jpg',
   true,
   false,
   0
@@ -99,7 +99,7 @@ SELECT
   'Margherita Pizza',
   'Fresh mozzarella, tomatoes, basil, and olive oil on thin crust',
   14.99,
-  'https://www.pexels.com/photo/freshly-baked-margherita-pizza-on-table-28945103/',
+  '/images/Margherita Pizza.jpg',
   true,
   true,
   0
@@ -112,7 +112,7 @@ SELECT
   'Beef Tenderloin',
   'Premium cut with mushroom sauce and garlic mashed potatoes',
   32.99,
-  'https://images.pexels.com/photos/1092730/pexels-photo-1092730.jpeg?auto=compress&cs=tinysrgb&w=600',
+  '/images/Beef Tenderloin.jpg',
   true,
   false,
   0
@@ -125,7 +125,7 @@ SELECT
   'Spicy Thai Curry',
   'Chicken with red curry, coconut milk, and fresh herbs',
   16.99,
-  'https://images.pexels.com/photos/3915857/pexels-photo-3915857.jpeg?auto=compress&cs=tinysrgb&w=600',
+  '/images/Spicy Thai Curry.jpg',
   true,
   false,
   3
@@ -138,7 +138,7 @@ SELECT
   'Vegetarian Lasagna',
   'Layers of pasta, ricotta, spinach, and tomato sauce',
   15.99,
-  'https://images.pexels.com/photos/821365/pexels-photo-821365.jpeg?auto=compress&cs=tinysrgb&w=600',
+  '/images/Vegetarian Lasagna.jpg',
   true,
   true,
   0
@@ -151,7 +151,7 @@ SELECT
   'Kung Pao Shrimp',
   'Shrimp with peanuts, vegetables, and spicy sauce over rice',
   18.99,
-  'https://images.pexels.com/photos/3026808/pexels-photo-3026808.jpeg?auto=compress&cs=tinysrgb&w=600',
+  '/images/Kung Pao Shrimp.jpg',
   true,
   false,
   2
@@ -164,7 +164,7 @@ SELECT
   'Chocolate Lava Cake',
   'Warm chocolate cake with a melting center, served with vanilla ice cream',
   8.99,
-  'https://images.pexels.com/photos/2097090/pexels-photo-2097090.jpeg?auto=compress&cs=tinysrgb&w=600',
+  '/images/Chocolate Lava Cake.jpg',
   true,
   true,
   0
@@ -177,7 +177,7 @@ SELECT
   'Tiramisu',
   'Classic Italian dessert with layers of espresso and mascarpone',
   7.99,
-  'https://images.pexels.com/photos/1092730/pexels-photo-1092730.jpeg?auto=compress&cs=tinysrgb&w=600',
+  '/images/Tiramisu.webp',
   true,
   true,
   0
@@ -190,7 +190,7 @@ SELECT
   'Cheesecake',
   'New York style cheesecake with strawberry topping',
   8.99,
-  'https://images.pexels.com/photos/821365/pexels-photo-821365.jpeg?auto=compress&cs=tinysrgb&w=600',
+  '/images/Cheesecake.jpg',
   true,
   true,
   0
@@ -203,7 +203,7 @@ SELECT
   'Panna Cotta',
   'Silky Italian custard with berry compote',
   7.99,
-  'https://images.pexels.com/photos/3915857/pexels-photo-3915857.jpeg?auto=compress&cs=tinysrgb&w=600',
+  '/images/Panna Cotta.jpg',
   true,
   true,
   0
@@ -216,7 +216,7 @@ SELECT
   'Fresh Orange Juice',
   'Freshly squeezed orange juice',
   4.99,
-  'https://images.pexels.com/photos/3873617/pexels-photo-3873617.jpeg?auto=compress&cs=tinysrgb&w=600',
+  '/images/Fresh Orange Juice.jpg',
   true,
   true,
   0
@@ -229,7 +229,7 @@ SELECT
   'Iced Tea',
   'Refreshing iced tea with lemon',
   3.99,
-  'https://images.pexels.com/photos/2954661/pexels-photo-2954661.jpeg?auto=compress&cs=tinysrgb&w=600',
+  '/images/Iced Tea.jpg',
   true,
   true,
   0
@@ -242,7 +242,7 @@ SELECT
   'Coffee',
   'Freshly brewed espresso or americano',
   3.49,
-  'https://images.pexels.com/photos/312418/pexels-photo-312418.jpeg?auto=compress&cs=tinysrgb&w=600',
+  '/images/Coffee.jpg',
   true,
   true,
   0
@@ -252,10 +252,10 @@ UNION ALL
 
 SELECT 
   (SELECT id FROM menu_categories WHERE name = 'Beverages' LIMIT 1),
-  'House Wine',
-  'Selection of red or white wine',
+  'Milk Tea',
+  'Tea brewed with dairy milk, ice and chewy tapioca pearls',
   6.99,
-  'https://images.pexels.com/photos/4551832/pexels-photo-4551832.jpeg?auto=compress&cs=tinysrgb&w=600',
+  '/images/Milk Tea.jpg',
   true,
   true,
   0

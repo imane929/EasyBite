@@ -199,4 +199,4 @@ CREATE INDEX IF NOT EXISTS idx_order_items_order ON order_items(order_id);
 CREATE INDEX IF NOT EXISTS idx_reviews_item ON reviews(menu_item_id);
 CREATE INDEX IF NOT EXISTS idx_reviews_user ON reviews(user_id);
 -- Disable email confirmations for Supabase Auth
-UPDATE auth.settings SET disable_email_confirmations = true;
+-- UPDATE auth.settings SET disable_email_confirmations = true;
