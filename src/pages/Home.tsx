@@ -32,7 +32,7 @@ export function Home() {
     <div className="min-h-screen bg-white">
       <section className="relative h-screen bg-gradient-to-r from-slate-900 to-slate-800 flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 opacity-20">
-          <div className="absolute inset-0 bg-[url('https://images.pexels.com/photos/1410235/pexels-photo-1410235.jpeg?auto=compress&cs=tinysrgb&w=600')] bg-cover bg-center" />
+          <div className="absolute inset-0 bg-[url('/home.png')] bg-cover bg-center" />
         </div>
 
         <div className="relative z-10 text-center px-4 max-w-3xl mx-auto">
@@ -129,20 +129,20 @@ export function Home() {
                 <MapPin className="w-5 h-5 text-amber-400" />
                 Location
               </h3>
-              <p className="text-slate-300">123 Food Street, Restaurant District, City 12345</p>
+              <p className="text-slate-300">123 Street, ABC District, X City </p>
             </div>
             <div>
               <h3 className="text-lg font-semibold mb-3 flex items-center gap-2">
                 <Phone className="w-5 h-5 text-amber-400" />
                 Contact
               </h3>
-              <p className="text-slate-300">(555) 123-4567</p>
-              <p className="text-slate-300">hello@easybite.com</p>
+              <p className="text-slate-300">(+212) 6 12 34 56 78</p>
+              <p className="text-slate-300">contact@easybite.com</p>
             </div>
             <div>
               <h3 className="text-lg font-semibold mb-3 flex items-center gap-2">
                 <Clock className="w-5 h-5 text-amber-400" />
-                Hours
+                Opening Hours
               </h3>
               <p className="text-slate-300">Mon-Thu: 11am - 10pm</p>
               <p className="text-slate-300">Fri-Sun: 11am - 11pm</p>
